@@ -1,0 +1,1 @@
+ We learned about the problems in the data we built and building data with legality and a physical basis adapted to us
