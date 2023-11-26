@@ -1,0 +1,1 @@
+We checked the preformence of the lstm model with the syntatic DB
