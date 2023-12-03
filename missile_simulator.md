@@ -1,0 +1,1 @@
+Yesterday and today we built a function that calculates air density, temperature, and pressure at a given altitude using the barometric formula.
